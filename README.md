@@ -4,6 +4,10 @@
 
 An independent multiplayer FPS gameplay design and interactive simulation project. Three simultaneously active hotspots create parallel opportunities to control space, deny enemy scoring and intercept reinforcements. Teams swap spawn sides after Round 1 and compete on cumulative score across two rounds.
 
+## Play the prototype
+
+**[Launch the browser demo](https://willzhangj.github.io/Three-Point-Clash/)**
+
 ## Project materials
 
 - [Game design document (English, 16 pages)](Three_Point_Clash_GDD_Chunxin_Zhang.pdf)
@@ -11,7 +15,7 @@ An independent multiplayer FPS gameplay design and interactive simulation projec
 - [Interactive HTML prototype](index.html)
 - [Publication QA](Three_Point_Clash_QA.md)
 
-The prototype is a self-contained HTML file. Download it and open it in a modern browser for offline use. It models rule events and scoring; it is not a networked FPS, gunplay simulation, or commercial implementation. A browser-hosted demo is planned through GitHub Pages; deployment will be verified separately.
+The prototype is a self-contained HTML file. Download it and open it in a modern browser for offline use. It models rule events and scoring; it is not a networked FPS, gunplay simulation, or commercial implementation. The browser-hosted demo is available through GitHub Pages.
 
 ## Design scope
 
@@ -24,6 +28,14 @@ The prototype is a self-contained HTML file. Download it and open it in a modern
 ## Prototype
 
 The interactive lab supports manual and automatic match events, replay and time stepping, configurable parameters, paired 45/60-point cap and 5v5/6v6 comparisons, scripted stress scenarios, scoring summaries, and an exportable event ledger. The original simulation logic and numerical configuration are retained in the English localization.
+
+## Prototype screenshots
+
+The following screenshots show the deployed scripted simulator, not human playtests.
+
+![Match demo](Prototype_Match_Demo.jpg)
+
+![Event ledger](Prototype_Event_Ledger.jpg)
 
 ## Evidence and limitations
 
